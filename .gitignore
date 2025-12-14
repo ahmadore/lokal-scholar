@@ -1,0 +1,89 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+wheels/
+pip-wheel-metadata/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+.virtualenv/
+
+# =========================
+# Python tooling
+# =========================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.pytype/
+.ruff_cache/
+.cache/
+
+# =========================
+# IDEs & Editors
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# =========================
+# Logs & runtime files
+# =========================
+*.log
+logs/
+*.pid
+
+# =========================
+# gRPC / Protobuf generated files
+# =========================
+*_pb2.py
+*_pb2_grpc.py
+
+# =========================
+# Environment & secrets
+# =========================
+.env.*
+*.env
+secrets/
+*.key
+*.pem
+*.crt
+
+# =========================
+# Docker
+# =========================
+docker-compose.override.yml
+
+# =========================
+# Kubernetes
+# =========================
+*.kubeconfig
+
+# =========================
+# OS-specific
+# =========================
+Thumbs.db
+
+# =========================
+# Misc
+# =========================
+tmp/
+temp/
